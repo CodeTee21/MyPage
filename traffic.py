@@ -106,21 +106,3 @@
 #     print(message[0:5])
 #     print(message[5:])
 # main()
-
-# def main():
-#     students = [
-#     {"name": "Alice", "scores": [85, 90, 78]},
-#     {"name": "Bob", "scores": [55, 60, 40]},
-#     {"name": "Charlie", "scores": [95, 100, 92]}
-# ]
-#     if students[name] == "Bob":
-#         print(students(name[0:2]))
-#     else score > 70:
-    #    print([name], passed with an average of [Average])
-
-def main():
-    vault_inputs = ["code_1234", "junk_999", "code_5678", "pass_0000", "code_9999"]
-    if vault_inputs == "code":
-        print("Access granted ID")
-    else:
-        print("Access Denied")
